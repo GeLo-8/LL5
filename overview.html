@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overview - Industrial Arts Manuals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            font-size: 14px;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #32CD32, #87CEEB, #FFFACD);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            color: #333;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .monitor {
+            background-color: #001F54;
+            border: 4px solid #2C3E50;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .monitor h1 {
+            font-size: 2.2em;
+            font-weight: bold;
+            color: #fff; /* White font inside monitor */
+        }
+
+        /* Accordion buttons */
+        .accordion {
+            background-color: #2C3E50;
+            color: #fff;
+            cursor: pointer;
+            padding: 12px 20px;
+            width: 100%;
+            border: none;
+            text-align: left;
+            outline: none;
+            font-size: 14px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transition: 0.3s;
+        }
+
+        .accordion:hover {
+            background-color: #3E5871;
+        }
+
+        .panel {
+            padding: 0 20px;
+            background-color: rgba(255,255,255,0.85);
+            display: none;
+            overflow: hidden;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        /* Nav buttons */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        nav li {
+            flex: 0 0 45%; /* 2 per row */
+            display: flex;
+            justify-content: center;
+        }
+
+        @media (max-width: 600px) {
+            nav li {
+                flex: 0 0 100%;
+            }
+        }
+
+        .keyboard-key {
+            position: relative;
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 50px;
+            min-width: 140px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            overflow: hidden;
+        }
+
+        .keyboard-key::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            border-radius: 50px 50px 0 0;
+            background: rgba(255,255,255,0.25);
+            pointer-events: none;
+        }
+
+        .keyboard-key:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+        }
+
+        /* UNIQUE nav button colors for Overview page */
+        .overview { background: linear-gradient(135deg, #3E2723, #5D4037); }        /* dark brown */
+        .overview:hover { background: linear-gradient(135deg, #5D4037, #795548); }
+
+        .keypoints { background: linear-gradient(135deg, #006064, #00838F); }      /* dark cyan */
+        .keypoints:hover { background: linear-gradient(135deg, #00838F, #00ACC1); }
+
+        .application { background: linear-gradient(135deg, #37474F, #455A64); }    /* blue-gray */
+        .application:hover { background: linear-gradient(135deg, #455A64, #607D8B); }
+
+        .challenges { background: linear-gradient(135deg, #4E342E, #6D4C41); }     /* dark chocolate */
+        .challenges:hover { background: linear-gradient(135deg, #6D4C41, #8D6E63); }
+
+        .solutions { background: linear-gradient(135deg, #1B5E20, #2E7D32); }      /* dark green */
+        .solutions:hover { background: linear-gradient(135deg, #2E7D32, #388E3C); }
+
+        .reflection { background: linear-gradient(135deg, #BF360C, #D84315); }     /* dark orange-red */
+        .reflection:hover { background: linear-gradient(135deg, #D84315, #FF5722); }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: rgba(255,255,255,0.85);
+            border-radius: 5px;
+            color: #001F54;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="monitor">
+            <h1>Overview</h1>
+        </div>
+
+        <!-- Accordion buttons -->
+        <button class="accordion"><i class="fas fa-file-alt"></i> Description</button>
+        <div class="panel">
+            <p>A manual is a document that gives instructions, guidelines, and information for specific tasks in industrial settings. It helps users understand procedures clearly, reduces mistakes, and improves productivity.</p>
+        </div>
+
+        <button class="accordion"><i class="fas fa-book-open"></i> Main Focus</button>
+        <div class="panel">
+            <p>The main focus of my topic is the types of Industrial Arts manuals such as training, safety, operations, maintenance, and quality assurance manuals.</p>
+        </div>
+
+        <button class="accordion"><i class="fas fa-exclamation-triangle"></i> Importance</button>
+        <div class="panel">
+            <p>They serve as reliable guides for tasks, promote safety by teaching proper practices, improve efficiency by reducing errors, and ensure quality by setting clear standards in work and production.</p>
+        </div>
+
+        <button class="accordion"><i class="fas fa-lightbulb"></i> Summary</button>
+        <div class="panel">
+            <p>Industrial Arts manuals are documents that give instructions, guidelines, and safety measures for specific tasks. They make work safer, easier, and more consistent, prepare students and workers to meet industry standards, and help industries provide better products and services for society.</p>
+        </div>
+
+        <!-- Navigation buttons -->
+        <nav>
+            <ul>
+                <li><a href="index.html" class="keyboard-key overview"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="key-points.html" class="keyboard-key keypoints"><i class="fas fa-key"></i> Key Points</a></li>
+                <li><a href="real-world-application.html" class="keyboard-key application"><i class="fas fa-globe"></i> Real-World Application</a></li>
+                <li><a href="challenges.html" class="keyboard-key challenges"><i class="fas fa-exclamation-triangle"></i> Challenges</a></li>
+                <li><a href="solutions.html" class="keyboard-key solutions"><i class="fas fa-wrench"></i> Solutions</a></li>
+                <li><a href="reflection.html" class="keyboard-key reflection"><i class="fas fa-lightbulb"></i> Reflection</a></li>
+            </ul>
+        </nav>
+
+        <footer>
+            <p>&copy; 2025 Team Ace</p>
+        </footer>
+    </div>
+
+    <script>
+        // Accordion functionality
+        const accordions = document.querySelectorAll(".accordion");
+        accordions.forEach(acc => {
+            acc.addEventListener("click", function() {
+                this.classList.toggle("active");
+                const panel = this.nextElementSibling;
+                if (panel.style.display === "block") {
+                    panel.style.display = "none";
+                } else {
+                    panel.style.display = "block";
+                }
+            });
+        });
+    </script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

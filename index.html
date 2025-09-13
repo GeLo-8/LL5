@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industrial Arts Manuals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            font-size: 14px;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(45deg, #32CD32, #87CEEB, #FFFACD);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            color: #333;
+        }
+
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .monitor {
+            background-color: #001F54;
+            border: 4px solid #2C3E50;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .monitor h1 {
+            font-size: 2.2em;
+            font-weight: bold;
+            background: linear-gradient(90deg, #FFD700, #FF8C00, #FFA500, #FFFF99);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 4s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        nav li {
+            flex: 0 0 45%; /* 2 per row */
+            display: flex;
+            justify-content: center;
+        }
+
+        @media (max-width: 600px) {
+            nav li {
+                flex: 0 0 100%; /* 1 per row on small screens */
+            }
+        }
+
+        .keyboard-key {
+            position: relative;
+            color: #fff;
+            padding: 12px 25px;
+            border-radius: 50px;
+            min-width: 140px;
+            text-align: center;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+            overflow: hidden;
+        }
+
+        .keyboard-key::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            border-radius: 50px 50px 0 0;
+            background: rgba(255,255,255,0.25);
+            pointer-events: none;
+        }
+
+        .keyboard-key:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 14px rgba(0,0,0,0.6);
+        }
+
+        /* UNIQUE gradient colors per nav button */
+        .overview { background: linear-gradient(135deg, #1B2735, #2C3E50); }
+        .overview:hover { background: linear-gradient(135deg, #2C3E50, #3E5871); }
+
+        .keypoints { background: linear-gradient(135deg, #4B0082, #6A0DAD); }
+        .keypoints:hover { background: linear-gradient(135deg, #6A0DAD, #8A2BE2); }
+
+        .application { background: linear-gradient(135deg, #013220, #006400); }
+        .application:hover { background: linear-gradient(135deg, #006400, #228B22); }
+
+        .challenges { background: linear-gradient(135deg, #5A0000, #8B0000); }
+        .challenges:hover { background: linear-gradient(135deg, #8B0000, #B22222); }
+
+        .solutions { background: linear-gradient(135deg, #0F2027, #2C5364); }
+        .solutions:hover { background: linear-gradient(135deg, #2C5364, #3E718C); }
+
+        .reflection { background: linear-gradient(135deg, #CC5500, #FF8C00); }
+        .reflection:hover { background: linear-gradient(135deg, #FF8C00, #FFA500); }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: rgba(255,255,255,0.85);
+            border-radius: 5px;
+            color: #001F54;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="monitor">
+            <h1>Industrial Arts Manuals</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="overview.html" class="keyboard-key overview"><i class="fas fa-book-open"></i> Overview</a></li>
+                <li><a href="key-points.html" class="keyboard-key keypoints"><i class="fas fa-key"></i> Key Points</a></li>
+                <li><a href="real-world-application.html" class="keyboard-key application"><i class="fas fa-globe"></i> Real-World Application</a></li>
+                <li><a href="challenges.html" class="keyboard-key challenges"><i class="fas fa-exclamation-triangle"></i> Challenges</a></li>
+                <li><a href="solutions.html" class="keyboard-key solutions"><i class="fas fa-wrench"></i> Solutions</a></li>
+                <li><a href="reflection.html" class="keyboard-key reflection"><i class="fas fa-lightbulb"></i> Reflection</a></li>
+            </ul>
+        </nav>
+        <footer>
+            <p>&copy; 2025 Team Ace</p>
+        </footer>
+    </div>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
